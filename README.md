@@ -1,6 +1,12 @@
-# Portofolio Devanida
+# Devanida's Space
 
-Situs statis (HTML, CSS, JS tanpa build). Deploy di Vercel: devanida.vercel.app
+Portofolio statis (HTML, CSS, dan JS tanpa build). Deploy di Vercel: devanida.vercel.app
 
-- `index.html` berisi seluruh halaman; foto, logo, dan video ada di folder yang sama.
-- Edit data (proyek, pengalaman, galeri, testimoni) langsung di `index.html`.
+```
+index.html            seluruh halaman (data proyek, pengalaman, galeri, testimoni ada di dalamnya)
+assets/
+  img/devanida.webp   foto utama
+  img/gallery/        foto dokumentasi mengajar dan kegiatan
+  img/logos/          logo afiliasi
+  video/              video dan poster FireBreak Rover
+```
